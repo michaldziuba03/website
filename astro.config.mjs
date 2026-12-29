@@ -11,6 +11,8 @@ import sitemap from "@astrojs/sitemap";
 // @ts-ignore
 const env = loadEnv(process.env.NODE_ENV, process.cwd(), "");
 
+const isDev = process.argv.includes("dev");
+
 // https://astro.build/config
 export default defineConfig({
   site: "https://michaldziuba.dev",
@@ -30,8 +32,13 @@ export default defineConfig({
   }), sitemap()],
   vite: {
     plugins: [tailwindcss()],
+    optimizeDeps: {
+      include: ["sanity", "sanity/structure", "@sanity/vision", "@sanity/code-input", "@sanity/icons"],
+    },
   },
-  adapter: netlify({
+  // The site is fully static, so the adapter is only needed for builds. In dev it
+  // starts Netlify emulation (Edge Functions etc.), which slows startup and fails.
+  adapter: isDev ? undefined : netlify({
     imageCDN: false,
   }),
 });
