@@ -61,3 +61,7 @@ pnpm dev
 ```
 
 The site will be available by default at `http://localhost:4321`.
+
+## License
+
+© Michał Dziuba. All rights reserved.
