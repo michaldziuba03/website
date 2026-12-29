@@ -14,8 +14,8 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/netlify": "^7.0.13",
-    "@astrojs/react": "^5.0.7",
+    "@astrojs/netlify": "^8.3.0",
+    "@astrojs/react": "^7.1.11",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@base-ui/react": "^1.10.0",
@@ -32,8 +32,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "6.1.2",
-    "astro-expressive-code": "^0.41.7",
+    "astro": "^7.5.3",
+    "astro-expressive-code": "^0.44.4",
     "astro-portabletext": "^0.13.0",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
@@ -53,7 +53,7 @@
     "styled-components": "^6.7.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^7.3.8"
+    "vite": "^8.4.5"
   },
   "devDependencies": {
     "@portabletext/types": "^4.0.3",
