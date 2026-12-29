@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: "npm" # also covers pnpm
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    # Same delay as minimumReleaseAge in pnpm-workspace.yaml
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "chore"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
