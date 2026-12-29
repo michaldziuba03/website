@@ -12,6 +12,7 @@ import {
   SiC,
   SiCplusplus,
   SiLinux,
+  SiRust,
 } from "react-icons/si";
 import type { IconType } from "react-icons";
 
@@ -29,6 +30,7 @@ const skills: { label: string; Icon: IconType }[] = [
   { label: "Linux", Icon: SiLinux },
   { label: "C", Icon: SiC },
   { label: "C++", Icon: SiCplusplus },
+  { label: "Rust", Icon: SiRust },
 ];
 
 export function TechStack() {

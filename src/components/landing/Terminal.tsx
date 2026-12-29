@@ -11,10 +11,10 @@ const LINES: TerminalLine[] = [
   { type: "blank" },
   { type: "cmd", text: "cat facts.txt" },
   { type: "output", text: "💼  Software Developer at 2cW" },
+  { type: "output", text: "💼  IT Administrator at Prywatne Szkoły im. Królowej Jadwigi w Lublinie" },
   { type: "output", text: "📖  Studying Computer Science" },
   { type: "output", text: "📍  Lublin, Poland" },
   { type: "output", text: "🎵  Metal music lover" },
-  { type: "output", text: "🎨  Pixel art creator" },
   { type: "blank" },
 ];
 
@@ -66,7 +66,7 @@ export function Terminal() {
     shownCount < LINES.length && LINES[shownCount].type === "cmd";
 
   return (
-    <div className="w-[480px] rounded-xl overflow-hidden font-mono text-[13px] select-none bg-[#282828] shadow-[0_25px_50px_rgba(0,0,0,0.4),0_0_0_1px_rgba(255,255,255,0.04)]">
+    <div className="w-[480px] xl:w-[640px] rounded-xl overflow-hidden font-mono text-[13px] select-none bg-[#282828] shadow-[0_25px_50px_rgba(0,0,0,0.4),0_0_0_1px_rgba(255,255,255,0.04)]">
       {/* Title bar — bg0_h */}
       <div className="flex items-center gap-2 px-4 py-3 bg-[#1d2021] border-b border-[#3c3836]">
         {/* Traffic lights — Gruvbox red/yellow/green */}
