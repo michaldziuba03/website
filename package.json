@@ -23,7 +23,7 @@
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@sanity/astro": "^3.6.2",
-    "@sanity/client": "^7.28.0",
+    "@sanity/client": "^8.18.0",
     "@sanity/code-input": "^7.3.18",
     "@sanity/icons": "^3.8.0",
     "@sanity/image-url": "^2.2.0",
