@@ -33,7 +33,7 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
     optimizeDeps: {
-      include: ["sanity", "sanity/structure", "@sanity/vision", "@sanity/code-input", "@sanity/icons"],
+      include: ["sanity", "sanity/structure", "@sanity/vision", "@sanity/code-input", "@sanity/icons/Play"],
     },
   },
   // The site is fully static, so the adapter is only needed for builds. In dev it
