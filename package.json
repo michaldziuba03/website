@@ -27,7 +27,7 @@
     "@sanity/code-input": "^7.3.18",
     "@sanity/icons": "^5.4.1",
     "@sanity/image-url": "^2.2.0",
-    "@sanity/ui": "^3.5.5",
+    "@sanity/ui": "^4.4.17",
     "@sanity/vision": "^5.31.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
